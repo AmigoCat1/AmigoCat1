@@ -47,7 +47,6 @@
 | Project | Description |
 | :--- | :--- |
 | [Chess Academy AI](https://github.com/AmigoCat1/ChessAcademyAM) | Chess analysis, Stockfish integration and opening academy |
-| [Heart Disease ML](https://github.com/AmigoCat1/Kursova-Heart-Disease-App) | Machine learning classification system |
 | [Portfolio](https://github.com/AmigoCat1/AmigoCat1.github.io) | Personal web development project |
 | [WEB2025](https://github.com/AmigoCat1/WEB2025) | Web development projects |
 | [OOP](https://github.com/AmigoCat1/OOP) | Object-oriented programming projects |
