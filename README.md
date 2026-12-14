@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="./banner.png" width="100%" alt="AMIGOCAT — Logic. Strategy. Precision." />
@@ -33,11 +34,11 @@ I build web applications and practical software solutions, combining logical thi
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python" />
 
 ### Frameworks & Technologies
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,mongodb;theme=dark" alt="React, Node.js, Express, Bootstrap, MongoDB" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,mongodb&amp;theme=dark" alt="React, Node.js, Express, Bootstrap, MongoDB" />
 
 ### Tools & Environments
 
@@ -114,6 +115,7 @@ Developing an interactive chess analysis and education platform that helps playe
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AmigoCat1&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9&amp;icon_color=8b949e&amp;ring_color=ffffff" alt="GitHub statistics" />
+
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmigoCat1&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=ffffff&amp;text_color=c9d1d9" alt="Most used languages" />
 
 <img width="80%" src="https://streak-stats.demolab.com?user=AmigoCat1&amp;hide_border=true&amp;background=0D1117&amp;stroke=30363D&amp;ring=FFFFFF&amp;fire=C9D1D9&amp;currStreakNum=FFFFFF&amp;sideNums=C9D1D9&amp;currStreakLabel=FFFFFF&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="GitHub contribution streak" />
@@ -126,12 +128,11 @@ Developing an interactive chess analysis and education platform that helps playe
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AmigoCat1&bg_color=0d1117&color=c9d1d9&line=ffffff&point=8b949e&area=true&area_color=30363d&hide_border=true&custom_title=Contribution%20Timeline" alt="GitHub activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AmigoCat1&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=ffffff&amp;point=8b949e&amp;area=true&amp;area_color=30363d&amp;hide_border=true&amp;custom_title=Contribution%20Timeline" alt="GitHub activity graph" />
 
 </div>
 
 ---
-
 
 <div align="center">
 
