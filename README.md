@@ -126,11 +126,12 @@ Developing an interactive chess analysis and education platform that helps playe
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AmigoCat1&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=ffffff&amp;point=8b949e&amp;area=true&amp;area_color=30363d&amp;hide_border=true" alt="GitHub activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AmigoCat1&bg_color=0d1117&color=c9d1d9&line=ffffff&point=8b949e&area=true&area_color=30363d&hide_border=true&custom_title=Contribution%20Timeline" alt="GitHub activity graph"/>
 
 </div>
 
 ---
+
 
 <div align="center">
 
