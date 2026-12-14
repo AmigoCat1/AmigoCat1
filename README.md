@@ -33,11 +33,11 @@ I build web applications and practical software solutions, combining logical thi
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,cs,java,cpp&amp;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, C#, Java and C++" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python;theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python" />
 
 ### Frameworks & Technologies
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,mongodb,sklearn&amp;theme=dark" alt="React, Node.js, Express, Bootstrap, MongoDB and scikit-learn" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,mongodb;theme=dark" alt="React, Node.js, Express, Bootstrap, MongoDB" />
 
 ### Tools & Environments
 
